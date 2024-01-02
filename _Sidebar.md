@@ -1,0 +1,1 @@
+- [django-vs-flask-vs-fastapi](https://analyticsindiamag.com/django-vs-flask-vs-fastapi-a-comparative-guide-to-python-web-frameworks/)
