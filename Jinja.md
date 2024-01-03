@@ -22,5 +22,6 @@
 ```
 ### default Jinja delimiters
 - {% ... %} for [Statements](https://jinja.palletsprojects.com/en/3.0.x/templates/#list-of-control-structures)
+  + [Template Inheritance](https://jinja.palletsprojects.com/en/3.0.x/templates/#template-inheritance)
 - {{ ... }} for [Expressions](https://jinja.palletsprojects.com/en/3.0.x/templates/#expressions) to print to the template output
 - {# ... #} for [Comments](https://jinja.palletsprojects.com/en/3.0.x/templates/#comments) not included in the template output
