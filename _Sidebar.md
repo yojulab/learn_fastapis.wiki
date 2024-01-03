@@ -1,2 +1,1 @@
 - [django-vs-flask-vs-fastapi](https://analyticsindiamag.com/django-vs-flask-vs-fastapi-a-comparative-guide-to-python-web-frameworks/)
-- [jinja2](https://jinja.palletsprojects.com/en/3.0.x/templates/)
