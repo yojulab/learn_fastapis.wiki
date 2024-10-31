@@ -8,7 +8,7 @@ app = FastAPI()
 @app.get("/")
 async def root():
     return {"message": "Hello World"}
-~$ uvicorn main:app --reload
+~$ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 @http://127.0.0.1:8000/
 @http://127.0.0.1:8000/docs
 @http://127.0.0.1:8000/redoc
