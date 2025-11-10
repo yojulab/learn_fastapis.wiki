@@ -1,3 +1,4 @@
+- [FastAPI 완벽 가이드](https://idrejcch.gensparkspace.com/)
 - framework, high performance, easy to learn, fast to code, ready for production
 - offical : https://fastapi.tiangolo.com/
 
